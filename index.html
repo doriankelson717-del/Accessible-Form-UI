@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form UI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <div class="left-section">
+        <label for="name" class="name">Full Name</label>
+        <input type="text" placeholder="What should we call you" />
+        <label for="email" class="email">Email</label>
+        <input type="email" placeholder="john@doe.com" />
+        <p class="error-message">Email is already taken</p>
+        <label for="password" class="password">Enter Password</label>
+        <input type="password" placeholder="xxxxxxxxx" />
+        <label for="password" class="password">Confirm Password</label>
+        <input type="password" placeholder="xxxxxxxxx" />
+        <button class="update-btn">Update Profile</button>
+      </div>
+      <div class="right-section">
+        <div class="progress-card">
+          <div class="progress-circle" style="--percentage: 65%">
+            <div class="progress-value">65%</div>
+          </div>
+          <p class="progress-label">Profile Completeness</p>
+        </div>
+
+        <div class="completion-card">
+          <ul>
+            <li class="done">Create Account</li>
+            <li class="done">Update Roadmap Progress</li>
+            <li class="done">Setup Public Profile</li>
+            <li>Complete your first project</li>
+            <li>Invite your Friends</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
